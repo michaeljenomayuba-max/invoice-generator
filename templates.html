@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Choose a template</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/invoice.css" />
+    <link rel="stylesheet" href="css/templates.css" />
+  </head>
+  <body>
+    <div class="app-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">Invoice Generator</a>
+      </div>
+    </div>
+
+    <div class="page-inner">
+      <div class="page-heading">Choose a template</div>
+      <div class="page-subheading">
+        Your information stays the same. Only the design changes.
+      </div>
+      <div class="tier-group">
+        <div class="tier-heading">Small purchases</div>
+        <div class="tier-text">
+          For one-off or low-value customers. Light and quick to read.
+        </div>
+        <div class="template-grid">
+          <div class="template-card" data-template="essential">
+            <div class="template-thumb">
+              <div class="template-thumb-inner"></div>
+            </div>
+            <div class="template-name">Essential</div>
+            <div class="template-text">
+              Simple, minimal, strong readability.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tier-group">
+        <div class="tier-heading">Members</div>
+        <div class="tier-text">
+          For frequent customers with regular medium-sized orders.
+        </div>
+        <div class="template-grid">
+          <div class="template-card" data-template="member-classic">
+            <div class="template-thumb">
+              <div class="template-thumb-inner"></div>
+            </div>
+            <div class="template-name">Member Classic</div>
+            <div class="template-text">Formal, ruled tables, member badge.</div>
+          </div>
+          <div class="template-card" data-template="member-plus">
+            <div class="template-thumb">
+              <div class="template-thumb-inner"></div>
+            </div>
+            <div class="template-name">Member Plus</div>
+            <div class="template-text">
+              Navy header band, soft sections, member badge.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tier-group">
+        <div class="tier-heading">VIP</div>
+        <div class="tier-text">
+          For top clients with large orders. Black and gold, or ivory and gold.
+        </div>
+        <div class="template-grid">
+          <div class="template-card" data-template="vip-noir">
+            <div class="template-thumb">
+              <div class="template-thumb-inner"></div>
+            </div>
+            <div class="template-name">VIP Noir</div>
+            <div class="template-text">Black page, gold type and rules.</div>
+          </div>
+          <div class="template-card" data-template="vip-ivory">
+            <div class="template-thumb">
+              <div class="template-thumb-inner"></div>
+            </div>
+            <div class="template-name">VIP Ivory</div>
+            <div class="template-text">
+              Ivory page, gold frame, centred crest-style header.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="action-bar">
+        <a class="button button-outline" href="editor.html">Back to editor</a>
+        <a class="button" href="preview.html">Continue to preview</a>
+      </div>
+    </div>
+
+    <div class="toast"></div>
+    <script src="js/common.js"></script>
+    <script src="js/invoice-render.js"></script>
+    <script src="js/templates.js"></script>
+  </body>
+</html>

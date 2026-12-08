@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Invoice preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/invoice.css" />
+    <link rel="stylesheet" href="css/preview.css" />
+  </head>
+  <body>
+    <div class="app-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">Invoice Generator</a>
+      </div>
+    </div>
+
+    <div class="page-inner">
+      <div class="preview-heading">
+        <div class="page-heading">Preview</div>
+        <div class="preview-actions">
+          <a class="button button-outline" href="editor.html">Edit invoice</a>
+          <a class="button button-outline" href="templates.html"
+            >Change template</a
+          >
+          <div class="button download-button">Download PDF</div>
+        </div>
+      </div>
+      <div class="invoice-scroll"><div class="invoice-holder"></div></div>
+    </div>
+
+    <div class="toast"></div>
+    <script src="js/common.js"></script>
+    <script src="js/invoice-render.js"></script>
+    <script src="js/preview.js"></script>
+  </body>
+</html>

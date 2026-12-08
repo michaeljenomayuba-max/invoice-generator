@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Invoice details</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/editor.css" />
+  </head>
+  <body>
+    <div class="app-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">Invoice Generator</a>
+      </div>
+    </div>
+
+    <div class="page-inner">
+      <div class="page-heading">Invoice details</div>
+      <div class="editor-layout">
+        <div class="editor-form">
+          <div class="error-box"></div>
+
+          <div class="form-section">
+            <div class="form-section-title">Your business</div>
+            <div class="field-grid">
+              <div class="field">
+                <div class="field-label">Business name</div>
+                <input
+                  class="input"
+                  data-field="businessName"
+                  placeholder="WhiteLion Luxury"
+                />
+              </div>
+              <div class="field">
+                <div class="field-label">Business email</div>
+                <input
+                  class="input"
+                  type="email"
+                  data-field="businessEmail"
+                  placeholder="hello@business.com"
+                />
+              </div>
+              <div class="field">
+                <div class="field-label">Phone</div>
+                <input
+                  class="input"
+                  data-field="businessPhone"
+                  placeholder="0803 000 0000"
+                />
+              </div>
+              <div class="field">
+                <div class="field-label">Logo (optional)</div>
+                <input class="input logo-input" type="file" accept="image/*" />
+                <div class="logo-note"></div>
+              </div>
+              <div class="field field-wide">
+                <div class="field-label">Address</div>
+                <input
+                  class="input"
+                  data-field="businessAddress"
+                  placeholder="Street, city, state"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">Customer</div>
+            <div class="field-grid">
+              <div class="field">
+                <div class="field-label">Full name</div>
+                <input class="input" data-field="customerName" />
+              </div>
+              <div class="field">
+                <div class="field-label">Email</div>
+                <input class="input" type="email" data-field="customerEmail" />
+              </div>
+              <div class="field">
+                <div class="field-label">Phone (optional)</div>
+                <input class="input" data-field="customerPhone" />
+              </div>
+              <div class="field">
+                <div class="field-label">Billing address (optional)</div>
+                <input class="input" data-field="customerAddress" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">Invoice information</div>
+            <div class="field-grid">
+              <div class="field">
+                <div class="field-label">Invoice number</div>
+                <input class="input" data-field="invoiceNumber" />
+              </div>
+              <div class="field">
+                <div class="field-label">Currency</div>
+                <select class="input" data-field="currency">
+                  <option value="NGN">Nigerian Naira (₦)</option>
+                  <option value="USD">US Dollar ($)</option>
+                  <option value="GBP">British Pound (£)</option>
+                  <option value="EUR">Euro (€)</option>
+                </select>
+              </div>
+              <div class="field">
+                <div class="field-label">Issue date</div>
+                <input class="input" type="date" data-field="issueDate" />
+              </div>
+              <div class="field">
+                <div class="field-label">Payment due date</div>
+                <input class="input" type="date" data-field="dueDate" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">Products and services</div>
+            <div class="items-head">
+              <div>Description</div>
+              <div>Qty</div>
+              <div>Unit price</div>
+              <div>Total</div>
+              <div></div>
+            </div>
+            <div class="items-list"></div>
+            <div class="empty-state">
+              No items yet. Add your first item to start the invoice.
+            </div>
+            <div class="button button-outline add-item-button">Add item</div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">Tax and discount (optional)</div>
+            <div class="field-grid">
+              <div class="field">
+                <div class="field-label">Tax (%)</div>
+                <input
+                  class="input"
+                  type="number"
+                  min="0"
+                  step="any"
+                  data-field="taxPercent"
+                  placeholder="7.5"
+                />
+              </div>
+              <div class="field">
+                <div class="field-label">Discount type</div>
+                <select class="input" data-field="discountType">
+                  <option value="amount">Fixed amount</option>
+                  <option value="percent">Percentage</option>
+                </select>
+              </div>
+              <div class="field">
+                <div class="field-label">Discount</div>
+                <input
+                  class="input"
+                  type="number"
+                  min="0"
+                  step="any"
+                  data-field="discountValue"
+                  placeholder="0"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">Notes (optional)</div>
+            <textarea
+              class="input"
+              rows="3"
+              data-field="notes"
+              placeholder="Thank you for your business. Bank transfer details..."
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="summary-panel">
+          <div class="summary-title">Summary</div>
+          <div class="summary-line">
+            <div>Subtotal</div>
+            <div class="summary-subtotal"></div>
+          </div>
+          <div class="summary-line">
+            <div>Tax</div>
+            <div class="summary-tax"></div>
+          </div>
+          <div class="summary-line">
+            <div>Discount</div>
+            <div class="summary-discount"></div>
+          </div>
+          <div class="summary-line summary-total">
+            <div>Total</div>
+            <div class="summary-grand-total"></div>
+          </div>
+          <div class="button button-block continue-button">Choose template</div>
+          <div class="button button-ghost button-block clear-button">
+            Clear all
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast"></div>
+    <script src="js/common.js"></script>
+    <script src="js/editor.js"></script>
+  </body>
+</html>
